@@ -10,7 +10,7 @@
   var products = catalog.products.slice();
   var categories = catalog.categories.slice();
 
-  var FORM_ENDPOINT = 'https://formsubmit.co/ajax/apstepina@gmail.com';
+  var FORM_ENDPOINT = 'https://formsubmit.co/ajax/74ee5d61b49119c10da369757d23522c';
   var PAGE_SIZE = 16;
 
   var state = {
